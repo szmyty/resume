@@ -145,8 +145,8 @@ def validate_facts() -> int:
         ("roles", "mit-lincoln-laboratory", "end"): "2025-08",
         ("roles", "mit-lincoln-laboratory", "display_dates"): "Apr 2019 - Aug 2025",
         ("roles", "incompris", "title"): "Founder & Systems Architect",
-        ("roles", "incompris", "start"): "2023-01",
-        ("roles", "incompris", "display_dates"): "Jan 2023 - Present",
+        ("roles", "incompris", "start"): "2024-12",
+        ("roles", "incompris", "display_dates"): "2024 - Present",
         ("research_artifacts", "reflector", "status"): "Independent DOI-backed research artifact",
         ("research_artifacts", "reflector", "concept_doi"): "10.5281/zenodo.20477044",
     }
@@ -164,15 +164,15 @@ def validate_facts() -> int:
             "institution": "Boston University",
             "degree": "M.S., Software Development",
             "start": "2021-09",
-            "end": "2023-04",
-            "display_dates": "Sep 2021 - Apr 2023",
+            "end": "2023-05",
+            "display_dates": "2023",
         },
         "umass-lowell-bs": {
             "institution": "University of Massachusetts Lowell",
             "degree": "B.S., Computer Science; Minor in Mathematics",
             "start": "2012-09",
-            "end": "2017-01",
-            "display_dates": "Sep 2012 - Jan 2017",
+            "end": "2017-02",
+            "display_dates": "2017",
         },
     }
     for education_id, expected in expected_education.items():
